@@ -14,15 +14,11 @@ import sys
 os.close(sys.stderr.fileno()) 
 
 # ================= 配置区 =================
-APP_ID = '8098922'
-API_KEY = 'O8fdBfbhOJLBTj8z2x06keHl'
-SECRET_KEY = os.getenv("SECRET_KEY"," ")
-
-DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY", "sk-your-api-key-here")
-DEEPSEEK_BASE_URL = "https://api.deepseek.com"
-MODEL = "deepseek-chat"
-
-CAR_IP = "10.206.236.227"  # 你的小车 IP
+APP_ID = os.getenv("BAIDU_APP_ID", "8098922")
+API_KEY = os.getenv("BAIDU_API_KEY", "")
+SECRET_KEY = os.getenv("BAIDU_SECRET_KEY", "")
+DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY", "")
+CAR_IP = os.getenv("CAR_IP", "10.206.236.227")
 
 # 增加了更多的目标点（注意坐标要在你地图的空地上）
 SEMANTIC_MAP = """
