@@ -1,6 +1,6 @@
 manifestVersion: 1
 package:
-  name: robonix.service.voice_nav
+  name: robonix.skill.voice_nav
   version: 0.1.0
   description: "Voice-driven navigation service for ROSMASTER X3 via Robonix."
   license: MIT
@@ -8,7 +8,9 @@ package:
   maintainers:
     - ppl3326 <2065678487@qq.com>
 
-# 注意这里加了 scripts/ 路径
 build: bash scripts/build.sh
 start: bash scripts/start.sh
 
+capabilities:
+  - name: "robonix/skill/voice_nav"
+    transport: "grpc"
